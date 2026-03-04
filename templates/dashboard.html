@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Monitoring Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="card">
+    <div class="header">
+        <h2>Live Monitoring</h2>
+        <p>Emotion and state analysis in progress</p>
+    </div>
+
+    <div class="status">
+        Camera: Active <br>
+        Emotion Analysis: Running
+    </div>
+
+    <p class="success">
+        System is monitoring in real-time
+    </p>
+
+    <a href="/user/logout">
+        <button class="btn">Logout</button>
+    </a>
+
+    <div class="footer">
+        Crowd Emotion Monitoring System
+    </div>
+</div>
+
+</body>
+</html>

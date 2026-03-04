@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="card">
+    <div class="header">
+        <h2>User Login</h2>
+        <p>Enter your User ID to start monitoring</p>
+    </div>
+
+    <form method="POST">
+        <div class="form-group">
+            <label>User ID</label>
+            <input type="text" name="user_id" required>
+        </div>
+
+        <button class="btn">Login</button>
+    </form>
+
+    <div class="footer">
+        Live Monitoring System
+    </div>
+</div>
+
+</body>
+</html>

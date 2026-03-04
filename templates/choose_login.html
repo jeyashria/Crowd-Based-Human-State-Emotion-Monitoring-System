@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="card">
+    <div class="header">
+        <h2>Welcome</h2>
+        <p>Select how you want to continue</p>
+    </div>
+
+    <a href="/admin/login">
+        <button class="btn">Admin Login</button>
+    </a>
+
+    <br><br>
+
+    <a href="/user/login">
+        <button class="btn">User Login</button>
+    </a>
+
+    <div class="footer">
+        Crowd Emotion Monitoring System
+    </div>
+</div>
+
+</body>
+</html>
